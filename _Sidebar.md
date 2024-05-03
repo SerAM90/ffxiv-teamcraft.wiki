@@ -16,4 +16,4 @@
 [License](License)
 
 **Code of Conduct**
-[CodeOfConduct](Code-of-Conduct)
+[Code Of Conduct](Code-of-Conduct)
