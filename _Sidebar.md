@@ -6,14 +6,14 @@
 **3rd Party Integration**    
 [Connecting](Connect-with-FFXIV-Teamcraft)
 
-**ReadMe**
+**ReadMe**\
 [ReadMe](ReadMe)
 
-**How to Contribute**
+**How to Contribute**\
 [Contributing](How-to-Contribute)
 
-**License**
+**License**\
 [License](License)
 
-**Code of Conduct**
+**Code of Conduct**\
 [Code Of Conduct](Code-of-Conduct)
