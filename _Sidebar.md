@@ -12,8 +12,9 @@
 **How to Contribute**\
 [Contributing](How-to-Contribute)
 
+**Code of Conduct**\
+[Code Of Conduct](Code-of-Conduct)
+
 **License**\
 [License](License)
 
-**Code of Conduct**\
-[Code Of Conduct](Code-of-Conduct)
